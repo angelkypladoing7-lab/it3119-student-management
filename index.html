@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IT 3119 Student Records Demo</title>
+</head>
+<body>
+
+    <main class="container">
+        <h1>Student Records</h1>
+        <p>Class demo only. Use synthetic data.</p>
+
+        <section>
+            <h2>Account</h2>
+            <form id="auth-form">
+                <input type="email" id="auth-email" placeholder="Email">
+                <input type="password" id="auth-password" placeholder="Password">
+
+                <button type="button" id="signup-button">Sign Up</button>
+                <button type="button" id="signin-button">Sign In</button>
+                <button type="button" id="signout-button">Sign Out</button>
+
+                <p id="auth-status"></p>
+            </form>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>Add / Edit Student</h2>
+
+            <form id="student-form">
+                <input type="hidden" id="student-id">
+
+                <input type="text" id="student-no"
+                    placeholder="Student Number" required>
+
+                <input type="text" id="full-name"
+                    placeholder="Full Name" required>
+
+                <input type="email" id="student-email"
+                    placeholder="Email" required>
+
+                <button type="submit">Save Student</button>
+            </form>
+
+            <p id="app-status"></p>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>Search Students</h2>
+            <input type="text" id="search-student"
+                placeholder="Search by name, number, or email">
+        </section>
+
+        <section>
+            <h2>Student List</h2>
+            <div id="student-list"></div>
+        </section>
+    </main>
+
+    <script type="module" src="/src/main.js"></script>
+</body>
+</html>
